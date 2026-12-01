@@ -1,4 +1,5 @@
 The project page URL 'https://roadmap.sh/projects/single-page-cv'
+
 Key requirements for this project:
 Semantic HTML: Use appropriate HTML tags to structure your CV.
 SEO Meta Tags: Include essential meta tags for SEO.
